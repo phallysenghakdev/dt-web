@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="DT Downloader Pro v1.6 - The ultimate high-speed media downloader for Windows. Download 4K, HD videos, and audio from Facebook, YouTube, TikTok, and more.">
+    <meta name="description" content="DT Downloader Pro v1.7.3 - The ultimate high-speed media downloader for Windows. Download 4K, HD videos, and audio from Facebook, YouTube, TikTok, and more.">
     <title>DT Downloader Pro - Ultimate Media Downloader</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Kantumruy+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -20,14 +20,37 @@
         <div class="container navbar">
             <div class="logo">
                 <i class="fa-solid fa-cloud-arrow-down logo-icon"></i>
-                <span>DT Downloader <span class="badge">Pro v1.6</span></span>
+                <span>DT Downloader <span class="badge">Pro v1.7.3</span></span>
             </div>
+            
             <nav class="nav-links">
-                <a href="#features">Features</a>
-                <a href="#simulator">Try Demo</a>
-                <a href="#pricing">Pricing</a>
-                <a href="#download" class="btn btn-secondary">Get App</a>
+                <a href="#features" data-i18n="nav_features">Features</a>
+                <a href="#simulator" data-i18n="nav_demo">Try Demo</a>
+                <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+                
+                <!-- Controls: Language & Theme -->
+                <div class="controls-group">
+                    <!-- Language Dropdown -->
+                    <div class="lang-selector" id="langSelector">
+                        <button class="control-btn" id="langBtn" aria-label="Switch Language">
+                            <i class="fa-solid fa-globe"></i>
+                            <span id="activeLang">EN</span>
+                        </button>
+                        <div class="lang-dropdown" id="langDropdown">
+                            <button data-lang="en">🇺🇸 English</button>
+                            <button data-lang="kh">🇰🇭 ភាសាខ្មែរ</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Theme Toggle Button -->
+                    <button class="control-btn" id="themeBtn" aria-label="Toggle Theme">
+                        <i class="fa-solid fa-moon" id="themeIcon"></i>
+                    </button>
+                </div>
+                
+                <a href="#download" class="btn btn-secondary" data-i18n="btn_get_app">Get App</a>
             </nav>
+            
             <button class="mobile-menu-btn" id="mobileMenuBtn">
                 <i class="fa-solid fa-bars"></i>
             </button>
@@ -36,82 +59,48 @@
 
     <!-- Mobile Nav -->
     <div class="mobile-nav" id="mobileNav">
-        <a href="#features">Features</a>
-        <a href="#simulator">Try Demo</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#download" class="btn btn-primary">Get App</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#simulator" data-i18n="nav_demo">Try Demo</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        
+        <div class="mobile-controls-row">
+            <button class="control-btn" id="mobileLangBtn"><i class="fa-solid fa-globe"></i> <span id="mobileActiveLang">EN</span></button>
+            <button class="control-btn" id="mobileThemeBtn"><i class="fa-solid fa-moon" id="mobileThemeIcon"></i></button>
+        </div>
+        
+        <a href="#download" class="btn btn-primary" data-i18n="btn_get_app">Get App</a>
     </div>
 
     <!-- Hero Section -->
     <section class="hero-section">
         <div class="container hero-grid">
             <div class="hero-text">
-                <h1>Fastest Media Downloader For Windows</h1>
-                <p>Download ultra-high-definition 4K & HD videos, shorts, and high-fidelity audio from Facebook, YouTube, TikTok, Instagram, and more with just one click.</p>
+                <h1 data-i18n="hero_title">Fastest Media Downloader For Windows</h1>
+                <p data-i18n="hero_desc">Download ultra-high-definition 4K & HD videos, shorts, and high-fidelity audio from Facebook, YouTube, TikTok, Instagram, and more with just one click.</p>
                 <div class="hero-actions">
-                    <a href="#download" class="btn btn-primary"><i class="fa-solid fa-download"></i> Download Free Trial</a>
-                    <a href="#simulator" class="btn btn-outline">Try Simulator <i class="fa-solid fa-play"></i></a>
+                    <a href="#download" class="btn btn-primary"><i class="fa-solid fa-download"></i> <span data-i18n="btn_free_trial">Download Free Trial</span></a>
+                    <a href="#simulator" class="btn btn-outline"><span data-i18n="btn_try_simulator">Try Simulator</span> <i class="fa-solid fa-play"></i></a>
                 </div>
                 <div class="hero-stats">
                     <div class="stat-item">
                         <span class="stat-number" data-target="5000">0</span><span>+</span>
-                        <p>Downloads</p>
+                        <p data-i18n="stat_downloads">Downloads</p>
                     </div>
                     <div class="stat-item">
                         <span class="stat-number" data-target="50">0</span><span>+</span>
-                        <p>Platforms Supported</p>
+                        <p data-i18n="stat_platforms">Platforms Supported</p>
                     </div>
                     <div class="stat-item">
-                        <span>v</span><span class="stat-number" data-target="1.6">1.6</span>
-                        <p>Latest Version</p>
+                        <span>v</span><span class="stat-number" data-target="1.7.3">1.7.3</span>
+                        <p data-i18n="stat_version">Latest Version</p>
                     </div>
                 </div>
             </div>
+            
+            <!-- Actual App Preview Image -->
             <div class="hero-graphic">
-                <div class="glass-card main-preview-card">
-                    <div class="card-header">
-                        <div class="dots">
-                            <span class="dot red"></span>
-                            <span class="dot yellow"></span>
-                            <span class="dot green"></span>
-                        </div>
-                        <span class="window-title">DT Downloader Pro Dashboard</span>
-                    </div>
-                    <div class="card-body">
-                        <div class="mock-search-bar">
-                            <i class="fa-solid fa-link"></i>
-                            <span class="placeholder">https://www.youtube.com/watch?v=dQw4w9WgXcQ</span>
-                            <span class="mock-download-btn">Extract</span>
-                        </div>
-                        <div class="mock-tasks">
-                            <div class="mock-task active">
-                                <i class="fa-brands fa-youtube platform-icon yt"></i>
-                                <div class="task-details">
-                                    <span class="task-name">Epic Cinematic 4K Video.mp4</span>
-                                    <div class="progress-track">
-                                        <div class="progress-bar-fill" style="width: 74%;"></div>
-                                    </div>
-                                    <div class="task-meta">
-                                        <span>74% Complete</span>
-                                        <span>12.4 MB/s</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="mock-task">
-                                <i class="fa-brands fa-facebook platform-icon fb"></i>
-                                <div class="task-details">
-                                    <span class="task-name">Viral Social Short Clip.mp4</span>
-                                    <div class="progress-track">
-                                        <div class="progress-bar-fill success" style="width: 100%;"></div>
-                                    </div>
-                                    <div class="task-meta">
-                                        <span class="text-success">Finished</span>
-                                        <span>32.8 MB</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="app-image-wrapper">
+                    <img src="app_preview.png" alt="DT Downloader Pro App Preview" class="app-preview-img">
                 </div>
             </div>
         </div>
@@ -120,7 +109,7 @@
     <!-- Platform Logos Bar -->
     <section class="platforms-bar">
         <div class="container flex-row">
-            <span>Supported Platforms:</span>
+            <span data-i18n="platform_supported_label">Supported Platforms:</span>
             <div class="platform-logos">
                 <span class="platform-tag"><i class="fa-brands fa-youtube text-red"></i> YouTube</span>
                 <span class="platform-tag"><i class="fa-brands fa-facebook text-blue"></i> Facebook</span>
@@ -135,39 +124,39 @@
     <section id="features" class="features-section">
         <div class="container">
             <div class="section-title">
-                <h2>Packed With Premium Features</h2>
-                <p>Designed to be lightweight, incredibly fast, and user-friendly for all your media downloading needs.</p>
+                <h2 data-i18n="features_title">Packed With Premium Features</h2>
+                <p data-i18n="features_subtitle">Designed to be lightweight, incredibly fast, and user-friendly for all your media downloading needs.</p>
             </div>
             <div class="features-grid">
                 <div class="feature-card glass-card">
                     <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
-                    <h3>High-Speed Downloads</h3>
-                    <p>Utilizes advanced multi-threaded technology to download videos up to 500% faster than standard browsers.</p>
+                    <h3 data-i18n="feat_speed_title">High-Speed Downloads</h3>
+                    <p data-i18n="feat_speed_desc">Utilizes advanced multi-threaded technology to download videos up to 500% faster than standard browsers.</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon"><i class="fa-solid fa-list-check"></i></div>
-                    <h3>Multi-Task Queue Manager</h3>
-                    <p>Queue up multiple links at once. Run parallel downloads and pause/resume tasks at your convenience.</p>
+                    <h3 data-i18n="feat_queue_title">Multi-Task Queue Manager</h3>
+                    <p data-i18n="feat_queue_desc">Queue up multiple links at once. Run parallel downloads and pause/resume tasks at your convenience.</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-                    <h3>Smart Link Recognition</h3>
-                    <p>Simply copy any valid video URL, and the tool will automatically extract formats, resolutions, and subtitles.</p>
+                    <h3 data-i18n="feat_extract_title">Smart Link Recognition</h3>
+                    <p data-i18n="feat_extract_desc">Simply copy any valid video URL, and the tool will automatically extract formats, resolutions, and subtitles.</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon"><i class="fa-solid fa-music"></i></div>
-                    <h3>MP3/Audio Converter</h3>
-                    <p>Extract high-quality audio files from videos instantly. Support for high bitrates (320kbps MP3, M4A, etc.).</p>
+                    <h3 data-i18n="feat_audio_title">MP3/Audio Converter</h3>
+                    <p data-i18n="feat_audio_desc">Extract high-quality audio files from videos instantly. Support for high bitrates (320kbps MP3, M4A, etc.).</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
-                    <h3>Browser Extension</h3>
-                    <p>Integration with your favorite browsers allowing you to capture media buttons straight from the webpage.</p>
+                    <h3 data-i18n="feat_ext_title">Browser Extension</h3>
+                    <p data-i18n="feat_ext_desc">Integration with your favorite browsers allowing you to capture media buttons straight from the webpage.</p>
                 </div>
                 <div class="feature-card glass-card">
                     <div class="feature-icon"><i class="fa-solid fa-key"></i></div>
-                    <h3>Safe & License Secured</h3>
-                    <p>Integrated with secure license key validation (KeyAuth) protecting your software and preventing unauthorized usage.</p>
+                    <h3 data-i18n="feat_sec_title">Safe & License Secured</h3>
+                    <p data-i18n="feat_sec_desc">Integrated with secure license key validation (KeyAuth) protecting your software and preventing unauthorized usage.</p>
                 </div>
             </div>
         </div>
@@ -177,8 +166,8 @@
     <section id="simulator" class="simulator-section">
         <div class="container">
             <div class="section-title">
-                <h2>Interactive Demo Simulator</h2>
-                <p>Test the UI directly in your browser. Paste a link below and watch DT Downloader Pro work its magic!</p>
+                <h2 data-i18n="sim_title">Interactive Demo Simulator</h2>
+                <p data-i18n="sim_subtitle">Test the UI directly in your browser. Paste a link below and watch DT Downloader Pro work its magic!</p>
             </div>
             <div class="simulator-container glass-card">
                 <div class="simulator-controls">
@@ -186,13 +175,13 @@
                         <i class="fa-solid fa-link"></i>
                         <input type="text" id="demoUrlInput" placeholder="Paste YouTube, Facebook, or TikTok link here..." value="https://www.youtube.com/watch?v=demo-video">
                     </div>
-                    <button class="btn btn-primary" id="demoStartBtn">Simulate Download</button>
+                    <button class="btn btn-primary" id="demoStartBtn" data-i18n="sim_btn">Simulate Download</button>
                 </div>
                 <div class="simulator-window">
                     <div class="window-inner" id="demoTasksList">
                         <div class="empty-state" id="emptyState">
                             <i class="fa-solid fa-arrow-down-long animate-bounce"></i>
-                            <p>Enter a link above and click "Simulate Download"</p>
+                            <p data-i18n="sim_placeholder">Enter a link above and click "Simulate Download"</p>
                         </div>
                     </div>
                 </div>
@@ -204,37 +193,37 @@
     <section id="pricing" class="pricing-section">
         <div class="container">
             <div class="section-title">
-                <h2>Simple & Transparent Pricing</h2>
-                <p>Choose the license plan that fits your downloading routine.</p>
+                <h2 data-i18n="pricing_title">Simple & Transparent Pricing</h2>
+                <p data-i18n="pricing_subtitle">Choose the license plan that fits your downloading routine.</p>
             </div>
             <div class="pricing-grid">
                 <div class="pricing-card glass-card">
-                    <h3>Free Trial</h3>
-                    <div class="price">$0<span> / 7 Days</span></div>
-                    <p class="plan-desc">Experience the speed limit-free for one week.</p>
+                    <h3 data-i18n="plan_trial_title">Free Trial</h3>
+                    <div class="price">$0<span data-i18n="plan_trial_period"> / 7 Days</span></div>
+                    <p class="plan-desc" data-i18n="plan_trial_desc">Experience the speed limit-free for one week.</p>
                     <ul class="plan-features">
-                        <li><i class="fa-solid fa-check"></i> Standard speed limits</li>
-                        <li><i class="fa-solid fa-check"></i> Max 3 queue tasks</li>
-                        <li><i class="fa-solid fa-check"></i> Audio / Video extraction</li>
-                        <li><i class="fa-solid fa-xmark text-muted"></i> No 4K downloads</li>
-                        <li><i class="fa-solid fa-xmark text-muted"></i> No browser extension</li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_trial_feat1">Standard speed limits</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_trial_feat2">Max 3 queue tasks</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_trial_feat3">Audio / Video extraction</span></li>
+                        <li><i class="fa-solid fa-xmark text-muted"></i> <span data-i18n="plan_trial_feat4" class="text-muted">No 4K downloads</span></li>
+                        <li><i class="fa-solid fa-xmark text-muted"></i> <span data-i18n="plan_trial_feat5" class="text-muted">No browser extension</span></li>
                     </ul>
-                    <a href="#download" class="btn btn-outline btn-full">Start Free Trial</a>
+                    <a href="#download" class="btn btn-outline btn-full" data-i18n="plan_btn_trial">Start Free Trial</a>
                 </div>
                 <div class="pricing-card glass-card popular">
-                    <div class="ribbon">Best Value</div>
-                    <h3>Lifetime Pro</h3>
-                    <div class="price">$19.99<span> / Lifetime</span></div>
-                    <p class="plan-desc">Unlock all features forever. One-time payment.</p>
+                    <div class="ribbon" data-i18n="plan_popular_badge">Best Value</div>
+                    <h3 data-i18n="plan_pro_title">Lifetime Pro</h3>
+                    <div class="price">$19.99<span data-i18n="plan_pro_period"> / Lifetime</span></div>
+                    <p class="plan-desc" data-i18n="plan_pro_desc">Unlock all features forever. One-time payment.</p>
                     <ul class="plan-features">
-                        <li><i class="fa-solid fa-check"></i> 500% Unlocked Speed</li>
-                        <li><i class="fa-solid fa-check"></i> Unlimited download tasks</li>
-                        <li><i class="fa-solid fa-check"></i> Supports 4K, 1080p, 60fps</li>
-                        <li><i class="fa-solid fa-check"></i> Audio Extractor (320kbps)</li>
-                        <li><i class="fa-solid fa-check"></i> Browser Extension Integration</li>
-                        <li><i class="fa-solid fa-check"></i> Lifetime free updates</li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_pro_feat1">500% Unlocked Speed</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_pro_feat2">Unlimited download tasks</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_pro_feat3">Supports 4K, 1080p, 60fps</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_pro_feat4">Audio Extractor (320kbps)</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_pro_feat5">Browser Extension Integration</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span data-i18n="plan_pro_feat6">Lifetime free updates</span></li>
                     </ul>
-                    <a href="#download" class="btn btn-primary btn-full">Get Lifetime Pro</a>
+                    <a href="#download" class="btn btn-primary btn-full" data-i18n="plan_btn_pro">Get Lifetime Pro</a>
                 </div>
             </div>
         </div>
@@ -243,16 +232,18 @@
     <!-- Download Section / Footer -->
     <section id="download" class="download-section">
         <div class="container text-center">
-            <h2>Ready to Download?</h2>
-            <p>Get the latest version of DT Downloader Pro and start downloading media files seamlessly.</p>
+            <h2 data-i18n="dl_title">Ready to Download?</h2>
+            <p data-i18n="dl_subtitle">Get the latest version of DT Downloader Pro and start downloading media files seamlessly.</p>
             <div class="download-box glass-card">
                 <div class="download-item">
                     <i class="fa-brands fa-windows os-icon"></i>
                     <div>
-                        <h3>Download for Windows</h3>
-                        <p>Compatible with Windows 10 & 11 (64-bit)</p>
+                        <h3 data-i18n="dl_card_title">Download for Windows</h3>
+                        <p data-i18n="dl_card_subtitle">Compatible with Windows 10 & 11 (64-bit)</p>
                     </div>
-                    <a href="#" class="btn btn-primary" onclick="alert('This is a demo. Download link can be connected here!')"><i class="fa-solid fa-file-arrow-down"></i> Download Installer (v1.6)</a>
+                    <a href="#" class="btn btn-primary" onclick="alert('This is a demo. Download link can be connected here!')">
+                        <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="dl_btn_text">Download Installer (v1.6)</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -261,7 +252,7 @@
     <footer class="footer">
         <div class="container text-center">
             <p>&copy; 2026 DailyTips. All rights reserved.</p>
-            <p class="footer-note">Designed beautifully for DT Downloader Pro</p>
+            <p class="footer-note" data-i18n="footer_note">Designed beautifully for DT Downloader Pro</p>
         </div>
     </footer>
 
